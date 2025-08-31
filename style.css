@@ -1,0 +1,120 @@
+/* Global */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+/* Header with Float */
+.navbar {
+  background: #1e293b;
+  padding: 10px 20px;
+  overflow: hidden; /* clear floats */
+}
+
+.logo {
+  float: left;
+  width: 70px;
+  height: 70px;
+  margin: 10px;
+}
+
+.navbar ul {
+  float: right;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar ul li {
+  display: inline-block;
+  margin-left: 20px;
+}
+
+.navbar ul li a {
+  text-decoration: none;
+  color: #f1f5f9;
+  transition: color 0.3s;
+}
+
+/* Pseudo-class */
+.navbar ul li a:hover {
+  color: #38bdf8;
+}
+
+.btn {
+  background: #38bdf8;
+  padding: 6px 14px;
+  border-radius: 4px;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #38bdf8, #1e40af);
+  color: white;
+}
+
+.hero .text {
+  max-width: 50%;
+}
+
+.hero .cta {
+  display: inline-block;
+  background: white;
+  color: #1e40af;
+  padding: 10px 20px;
+  border-radius: 6px;
+  margin-top: 15px;
+  text-decoration: none;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2); /* Shadow */
+}
+
+/* Pseudo-class hover */
+.hero .cta:hover {
+  background: #f1f5f9;
+}
+
+/* Pseudo-element */
+.hero h1::after {
+  content: " :)";
+  color: yellow;
+}
+
+/* Features */
+.features {
+  display: flex;
+  justify-content: space-around;
+  padding: 40px 20px;
+  background: #f8fafc;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  width: 30%;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+/* Complex Selector */
+.features .card:hover p {
+  color: #1e40af;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #1e293b;
+  color: #f1f5f9;
+}
